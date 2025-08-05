@@ -1,0 +1,14 @@
+#define BTN_ST_S 2
+#define BTN_ST_J 9
+#define BTN_DR_S 27
+#define BTN_DR_J 21
+#define LED_ST_S 3
+#define LED_ST_J 13
+#define LED_DR_S 26
+#define LED_DR_J 19
+#define LED_ABS 14
+#define NUM_WHEELS 4
+#define NUM_LED 5
+#define VEHICLE_SPEED 100.0f
+#define SLIP_THRESHOLD 0.2f
+#define BUZZER_PIN 28
